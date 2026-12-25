@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Field of Honor – Vincent Desmay</title>
+  <meta name="description" content="Field of Honor, un jeu de tactique au tour par tour écrit en C11 avec Allegro 5, jouable dans le navigateur.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="top-name" href="../index.html">Vincent Desmay</a>
+    <nav aria-label="Sections">
+      <a href="../index.html#projets">Projets</a>
+      <a href="../index.html#competences">Compétences</a>
+      <a href="../index.html#parcours">Parcours</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="case-head">
+      <a class="back" href="../index.html#projets">Retour aux projets</a>
+      <p class="meta"><span>Projet personnel</span> depuis 2024</p>
+      <h1>Field of Honor</h1>
+      <p class="case-lead">Un jeu de tactique au tour par tour écrit en C. Né d'un projet d'école à quatre en prépa, je l'ai repris seul pour le plaisir, avec l'aide de Claude Code.</p>
+      <dl class="facts">
+        <div><dt>Langage</dt><dd>C11, Allegro 5</dd></div>
+        <div><dt>Plateformes</dt><dd>Windows et navigateur</dd></div>
+        <div><dt>Jouer</dt><dd><a href="https://viimayonnaise.itch.io/field-of-honor">Sur itch.io</a></dd></div>
+      </dl>
+    </section>
+
+    <div class="case-hero">
+      <figure class="visual visual-shot"><img src="../media/fh-menu.webp" width="720" height="630" alt="Écran titre de Field of Honor : le logo du jeu, un menu Jouer, Expédition, Campagne, et un soldat et un char en silhouette au coucher du soleil" style="max-width:720px;margin:0 auto"><figcaption>L'écran titre.</figcaption></figure>
+    </div>
+
+    <div class="case-body">
+      <section class="case-sec" aria-labelledby="s-contenu">
+        <h2 id="s-contenu">Ce qu'il y a dedans</h2>
+        <div>
+          <ul>
+            <li><strong>Des modes de jeu variés</strong> : duel, survie par vagues avec un boss toutes les 5 vagues, Guerre des chars avec infanterie en escouades, et Expédition, un roguelite avec des améliorations permanentes.</li>
+            <li><strong>Trois campagnes de cinq missions</strong>, avec de l'expérience et des grades.</li>
+            <li><strong>Des systèmes de combat poussés</strong> : terrains, brouillard de guerre, météo, objectifs de zone et de drapeau, coups critiques et attaques dans le dos.</li>
+            <li><strong>Des outils autour du jeu</strong> : tutoriel, éditeur de cartes, replays, succès et statistiques.</li>
+            <li><strong>Du multijoueur en réseau</strong> par sockets TCP, et une version navigateur compilée avec Emscripten.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-sec" aria-labelledby="s-images">
+        <h2 id="s-images">En images</h2>
+        <div>
+        <div class="gallery">
+          <figure><img src="../media/fh-pluie.webp" width="1276" height="716" loading="lazy" alt="Partie sous la pluie : les routes deviennent boueuses et réduisent la portée des tirs"><figcaption>La météo change la partie : sous la pluie, les tirs à distance perdent une case.</figcaption></figure>
+          <figure><img src="../media/fh-brouillard.webp" width="1276" height="716" loading="lazy" alt="Partie avec brouillard de guerre : seule la zone autour des unités du joueur est visible"><figcaption>Le brouillard de guerre : on ne voit que ce que ses unités voient.</figcaption></figure>
+          <figure><img src="../media/fh-ligne-de-front.webp" width="1276" height="716" loading="lazy" alt="Grande carte avec bunkers, tranchées et quatre chars répartis sur le terrain"><figcaption>Une grande carte à quatre joueurs, avec bunkers et tranchées.</figcaption></figure>
+        </div>
+        <p style="margin-top:1rem;color:var(--muted);font-size:.9rem">Chars : jimhatama (CC-BY). Personnages : sprites LPC (CC-BY-SA).</p>
+        </div>
+      </section>
+
+      <section class="case-sec" aria-labelledby="s-technique">
+        <h2 id="s-technique">Côté technique</h2>
+        <div>
+          <p>Le code est découpé en modules par rôle : rendu et caméra, règles et compétences, intelligence artificielle, cartes, interface, sauvegarde, réseau, sons. Les sauvegardes utilisent un format versionné pour rester lisibles d'une version à l'autre.</p>
+          <p>Pour garder un code propre sur un projet de cette taille :</p>
+          <ul>
+            <li>compilation avec <code>-Wall -Wextra</code>, sans aucun avertissement ;</li>
+            <li>des tests automatiques ;</li>
+            <li>un simulateur qui fait jouer l'IA contre elle-même sur des centaines de parties pour équilibrer les combats. L'IA retravaillée par rôle (tireurs, soutiens, repli à couvert) bat l'ancienne dans 54 à 67 % des parties.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="case-sec" aria-labelledby="s-outils">
+        <h2 id="s-outils">Outils</h2>
+        <div>
+          <p class="tools">C11, Allegro 5, GCC sous MSYS2, sockets TCP, Emscripten, Git et GitHub, Claude Code</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="case-next" aria-labelledby="s-suite">
+      <h2 id="s-suite">Envie d'essayer ?</h2>
+      <p><a href="https://viimayonnaise.itch.io/field-of-honor">Jouer sur itch.io</a></p>
+      <p><a href="sae304.html">Projet précédent : téléphonie IP d'entreprise</a></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Vincent Desmay, 2026. Site fait main en HTML et CSS, sans framework.</p>
+  </footer>
+</body>
+</html>
