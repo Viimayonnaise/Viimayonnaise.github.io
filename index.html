@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vincent Desmay – Réseaux, télécoms et cybersécurité</title>
+  <meta name="description" content="Portfolio de Vincent Desmay, étudiant en BUT Réseaux & Télécommunications (parcours cybersécurité) à l'IUT de Villetaneuse. Recherche un stage à partir d'avril 2027.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projets">Aller aux projets</a>
+
+  <header class="top">
+    <a class="top-name" href="#">Vincent Desmay</a>
+    <nav aria-label="Sections">
+      <a href="#projets">Projets</a>
+      <a href="#competences">Compétences</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="nom">
+      <p class="hero-role">Étudiant en BUT Réseaux &amp; Télécommunications, parcours cybersécurité<br>IUT de Villetaneuse, Université Sorbonne Paris Nord</p>
+      <h1 id="nom">Vincent<br>Desmay</h1>
+
+      <!-- Un câble RJ45 : les 8 fils dans l'ordre T568B, puis la prise -->
+      <div class="cable-row" aria-hidden="true">
+        <div class="cable">
+          <span class="w wo"></span><span class="w o"></span>
+          <span class="w wg"></span><span class="w b"></span>
+          <span class="w wb"></span><span class="w g"></span>
+          <span class="w wbr"></span><span class="w br"></span>
+        </div>
+        <svg class="plug" viewBox="0 0 150 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 30 H24 V70 H0 Z" fill="#c9d1cf"/>
+<rect x="22" y="14" width="110" height="72" rx="8" fill="rgba(255,255,255,.55)" stroke="#14212b" stroke-width="2.5"/>
+<rect x="132" y="30" width="10" height="40" rx="2" fill="#14212b" opacity=".85"/>
+<path d="M44 14 L114 3 Q121 2 121 9 L119 14" fill="rgba(255,255,255,.55)" stroke="#14212b" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="96" y="20.0" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="27.6" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="35.2" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="42.8" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="50.4" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="58.0" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="65.6" width="30" height="4.2" rx="1" fill="#d4a63c"/><rect x="96" y="73.19999999999999" width="30" height="4.2" rx="1" fill="#d4a63c"/>
+<rect x="22" y="22.5" width="72" height="5" fill="#fbfbf8"/><rect x="22" y="29.5" width="72" height="5" fill="#e5822a"/><rect x="22" y="36.5" width="72" height="5" fill="#fbfbf8"/><rect x="22" y="43.5" width="72" height="5" fill="#2c6db3"/><rect x="22" y="50.5" width="72" height="5" fill="#fbfbf8"/><rect x="22" y="57.5" width="72" height="5" fill="#3c9a5c"/><rect x="22" y="64.5" width="72" height="5" fill="#fbfbf8"/><rect x="22" y="71.5" width="72" height="5" fill="#84553a"/>
+</svg>
+      </div>
+
+      <div class="hero-foot">
+        <p class="hero-pitch">Je cherche un <strong>stage de 8 à 12 semaines à partir d'avril 2027</strong> en réseau, télécoms ou sécurité. J'aime surtout quand ça se passe sur du vrai matériel : câbler, configurer, casser, comprendre, réparer.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="#contact">Me contacter</a>
+          <a class="btn" href="cv.pdf" download>Télécharger mon CV</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="block" aria-labelledby="t-projets">
+      <h2 id="t-projets">Projets</h2>
+
+      <article class="feat">
+        <figure class="visual"><svg viewBox="0 0 480 340" role="img" aria-label="Schéma : côté LAN, un IPBX FreePBX, deux softphones Linphone et un poste d'administration ; un pare-feu Stormshield fait le filtrage et le NAT ; côté WAN, un opérateur simulé sous Asterisk ; un trunk SIP relie FreePBX à l'opérateur à travers le pare-feu" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, sans-serif">
+<rect x="18" y="40" width="200" height="236" rx="12" fill="none" stroke="#3a4c5a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="32" y="64" fill="#8b9aa5" font-size="13">LAN de l'entreprise</text>
+<rect x="58" y="84" width="120" height="38" rx="6" fill="#3c9a5c"/>
+<text x="118" y="102" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">IPBX</text>
+<text x="118" y="116" fill="#e6f2ea" font-size="10" text-anchor="middle">FreePBX 17</text>
+<g stroke="#eef1f0" stroke-width="1.2" opacity=".55"><line x1="70" y1="190" x2="118" y2="122"/><line x1="118" y1="190" x2="118" y2="122"/><line x1="166" y1="190" x2="118" y2="122"/></g>
+<g fill="none" stroke="#eef1f0" stroke-width="1.6"><rect x="52" y="190" width="36" height="26" rx="4"/><rect x="100" y="190" width="36" height="26" rx="4"/><rect x="148" y="190" width="36" height="26" rx="4"/></g>
+<g fill="#2c6db3"><rect x="58" y="196" width="24" height="8" rx="1.5"/><rect x="106" y="196" width="24" height="8" rx="1.5"/></g>
+<rect x="154" y="196" width="24" height="8" rx="1.5" fill="#8b9aa5"/>
+<g fill="#eef1f0" font-size="11" text-anchor="middle"><text x="70" y="234">141</text><text x="118" y="234">142</text><text x="166" y="234">admin</text></g>
+<text x="94" y="258" fill="#8b9aa5" font-size="10" text-anchor="middle">Linphone</text>
+<rect x="216" y="128" width="48" height="36" rx="3" fill="#84553a"/>
+<g stroke="#14212b" stroke-width="1.5"><line x1="216" x2="264" y1="140" y2="140"/><line x1="216" x2="264" y1="152" y2="152"/><line x1="232" x2="232" y1="128" y2="140"/><line x1="248" x2="248" y1="128" y2="140"/><line x1="226" x2="226" y1="140" y2="152"/><line x1="242" x2="242" y1="140" y2="152"/><line x1="256" x2="256" y1="140" y2="152"/><line x1="232" x2="232" y1="152" y2="164"/><line x1="248" x2="248" y1="152" y2="164"/></g>
+<text x="240" y="186" fill="#eef1f0" font-size="12" font-weight="700" text-anchor="middle">Stormshield</text>
+<text x="240" y="202" fill="#8b9aa5" font-size="10" text-anchor="middle">filtrage + NAT</text>
+<rect x="262" y="40" width="200" height="236" rx="12" fill="none" stroke="#3a4c5a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="448" y="64" fill="#8b9aa5" font-size="13" text-anchor="end">WAN</text>
+<g transform="translate(372 146)"><ellipse cx="0" cy="0" rx="62" ry="30" fill="#14212b" stroke="#eef1f0" stroke-width="1.6"/><text x="0" y="-3" fill="#eef1f0" font-size="13" font-weight="700" text-anchor="middle">Opérateur</text><text x="0" y="14" fill="#8b9aa5" font-size="11" text-anchor="middle">Asterisk</text></g>
+<path d="M178 103 C 205 103, 200 146, 216 146" stroke="#e5822a" stroke-width="2.5" fill="none"/>
+<line x1="264" y1="146" x2="310" y2="146" stroke="#e5822a" stroke-width="2.5"/>
+<text x="240" y="114" fill="#e5822a" font-size="12" text-anchor="middle">trunk SIP</text>
+<text x="18" y="320" fill="#8b9aa5" font-size="11">Schéma de principe</text></svg></figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 304</span> BUT2, 2026, en binôme</p>
+          <h3>Téléphonie IP d'entreprise derrière un pare-feu</h3>
+          <p>Déploiement d'une téléphonie sur IP sécurisée : essai de 3CX, puis mise en place d'un IPBX FreePBX, d'un pare-feu Stormshield qui filtre et traduit les adresses, et raccordement à un opérateur simulé sous Asterisk. Le tout virtualisé sous Proxmox, avec validation par captures Wireshark.</p>
+          <p class="tools">FreePBX, 3CX, Asterisk, Stormshield, SIP et RTP, Wireshark, Proxmox</p>
+          <p class="links"><a class="more-link" href="projets/sae304.html">En savoir plus sur le projet</a></p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual"><svg viewBox="0 0 480 340" role="img" aria-label="Schéma : des agents sur les postes envoient leurs mesures à un serveur TCP, qui les enregistre dans PostgreSQL ; l'interface web Flask les affiche sous forme de tableau de bord" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, sans-serif">
+<text x="24" y="30" fill="#8b9aa5" font-size="12">Postes supervisés</text>
+<g fill="none" stroke="#eef1f0" stroke-width="1.6"><rect x="24" y="48" width="64" height="40" rx="5"/><rect x="24" y="116" width="64" height="40" rx="5"/><rect x="24" y="184" width="64" height="40" rx="5"/></g>
+<g fill="#2c6db3"><rect x="32" y="56" width="48" height="16" rx="2"/><rect x="32" y="124" width="48" height="16" rx="2"/><rect x="32" y="192" width="48" height="16" rx="2"/></g>
+<g fill="#eef1f0" font-size="10" text-anchor="middle"><text x="56" y="83">agent</text><text x="56" y="151">agent</text><text x="56" y="219">agent</text></g>
+<g stroke="#e5822a" stroke-width="2" fill="none"><path d="M88 68 C 120 68, 120 136, 152 136"/><path d="M88 136 L152 136"/><path d="M88 204 C 120 204, 120 136, 152 136"/></g>
+<text x="120" y="250" fill="#e5822a" font-size="11" text-anchor="middle">mesures (TCP)</text>
+<rect x="152" y="116" width="96" height="40" rx="6" fill="#84553a"/><text x="200" y="141" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">Serveur TCP</text>
+<line x1="248" y1="136" x2="282" y2="136" stroke="#eef1f0" stroke-width="2"/>
+<g transform="translate(318 136)"><ellipse cx="0" cy="-16" rx="34" ry="9" fill="#14212b" stroke="#eef1f0" stroke-width="1.6"/><path d="M-34 -16 V16 A34 9 0 0 0 34 16 V-16" fill="#14212b" stroke="#eef1f0" stroke-width="1.6"/><text x="0" y="8" fill="#eef1f0" font-size="11" text-anchor="middle">PostgreSQL</text></g>
+<line x1="318" y1="162" x2="318" y2="196" stroke="#eef1f0" stroke-width="2"/>
+<rect x="232" y="196" width="226" height="112" rx="8" fill="#eef1f0"/>
+<rect x="232" y="196" width="226" height="20" rx="8" fill="#3c9a5c"/><rect x="232" y="206" width="226" height="10" fill="#3c9a5c"/>
+<text x="244" y="210" fill="#fbfbf8" font-size="11" font-weight="700">Interface web Flask</text>
+<polyline points="246,288 276,270 300,278 326,248 352,258 380,236 410,250 444,232" fill="none" stroke="#2c6db3" stroke-width="2.4"/>
+<rect x="246" y="226" width="58" height="12" rx="3" fill="#14212b" opacity=".85"/><rect x="310" y="226" width="40" height="12" rx="3" fill="#e5822a"/>
+<text x="24" y="322" fill="#8b9aa5" font-size="11">Schéma de principe</text></svg></figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 3.02</span> BUT2, 2026, en équipe de quatre</p>
+          <h3>Superviser un parc informatique</h3>
+          <p>Des agents relèvent l'état des postes et l'envoient à un serveur, qui l'enregistre dans une base PostgreSQL. J'ai développé l'interface web en Flask : connexion avec mots de passe hachés, tableau de bord, historique, seuils d'alerte réservés aux administrateurs, alertes visuelles et graphiques sur une heure, un jour ou une semaine.</p>
+          <p>J'étais aussi Scrum Master de l'équipe : j'ai organisé le travail dans un tableau Trello et suivi l'avancement de chacun.</p>
+          <p class="tools">Python, Flask, PostgreSQL, Chart.js, Git et GitHub, Trello, Scrum</p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual visual-shot"><img src="media/fh-zone.webp" width="1276" height="716" loading="lazy" alt="Capture de Field of Honor : une carte vue de dessus avec des chars, un objectif de zone, le journal de combat à gauche et l'ordre des tours à droite"><figcaption>Capture du jeu, mode Guerre des chars. Chars : jimhatama (CC-BY).</figcaption></figure>
+        <div class="feat-text">
+          <p class="meta"><span>Projet personnel</span> depuis 2024</p>
+          <h3>Field of Honor, un jeu de tactique en C</h3>
+          <p>Né d'un projet d'école à quatre en prépa, je l'ai repris seul pour le plaisir, avec l'aide de Claude Code. C'est aujourd'hui un vrai jeu de tactique au tour par tour : trois campagnes, un mode survie, un roguelite, un éditeur de cartes, du multijoueur en réseau (TCP) et une version jouable dans le navigateur.</p>
+          <p>Ce qui m'a le plus appris : compiler sans aucun avertissement, écrire des tests automatiques, et équilibrer les combats avec un simulateur qui fait jouer l'IA contre elle-même sur des centaines de parties.</p>
+          <p class="tools">C11, Allegro 5, sockets TCP, Emscripten, Git</p>
+          <p class="links"><a class="more-link" href="projets/field-of-honor.html">En savoir plus sur le projet</a> <a href="https://viimayonnaise.itch.io/field-of-honor">Jouer sur itch.io</a></p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual"><svg viewBox="0 0 480 340" role="img" aria-label="Schéma : Internet, un routeur pare-feu, un switch cœur et quatre segments réseau" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, sans-serif"><line x1="240" y1="48" x2="240" y2="98" stroke="#eef1f0" stroke-width="2"/><line x1="240" y1="122" x2="240" y2="168" stroke="#eef1f0" stroke-width="2"/><path d="M240 192 C 240 220, 80 214, 80 246" stroke="#2c6db3" stroke-width="2" fill="none"/><path d="M240 192 C 240 220, 190 214, 190 246" stroke="#3c9a5c" stroke-width="2" fill="none"/><path d="M240 192 C 240 220, 300 214, 300 246" stroke="#e5822a" stroke-width="2" fill="none"/><path d="M240 192 C 240 220, 410 214, 410 246" stroke="#84553a" stroke-width="2" fill="none"/><g><ellipse cx="240" cy="34" rx="54" ry="20" fill="#14212b" stroke="#eef1f0" stroke-width="1.6"/><text x="240" y="39" fill="#eef1f0" font-size="13" text-anchor="middle">Internet</text></g><rect x="165.0" y="97.0" width="150" height="26" rx="6" fill="#84553a"/><text x="240" y="114.5" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">Routeur / pare-feu</text><rect x="165.0" y="167.0" width="150" height="26" rx="6" fill="#eef1f0"/><text x="240" y="184.5" fill="#14212b" font-size="13" font-weight="700" text-anchor="middle">Switch cœur</text><rect x="34.0" y="246.0" width="92" height="32" rx="6" fill="#2c6db3"/><text x="80" y="266.5" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">VLAN 10</text><rect x="53" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#2c6db3" stroke-width="1.4"/><line x1="60" y1="300" x2="60" y2="305" stroke="#2c6db3" stroke-width="1.4"/><rect x="71" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#2c6db3" stroke-width="1.4"/><line x1="78" y1="300" x2="78" y2="305" stroke="#2c6db3" stroke-width="1.4"/><rect x="89" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#2c6db3" stroke-width="1.4"/><line x1="96" y1="300" x2="96" y2="305" stroke="#2c6db3" stroke-width="1.4"/><rect x="144.0" y="246.0" width="92" height="32" rx="6" fill="#3c9a5c"/><text x="190" y="266.5" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">VLAN 20</text><rect x="163" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#3c9a5c" stroke-width="1.4"/><line x1="170" y1="300" x2="170" y2="305" stroke="#3c9a5c" stroke-width="1.4"/><rect x="181" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#3c9a5c" stroke-width="1.4"/><line x1="188" y1="300" x2="188" y2="305" stroke="#3c9a5c" stroke-width="1.4"/><rect x="199" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#3c9a5c" stroke-width="1.4"/><line x1="206" y1="300" x2="206" y2="305" stroke="#3c9a5c" stroke-width="1.4"/><rect x="254.0" y="246.0" width="92" height="32" rx="6" fill="#e5822a"/><text x="300" y="266.5" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">VLAN 30</text><rect x="273" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#e5822a" stroke-width="1.4"/><line x1="280" y1="300" x2="280" y2="305" stroke="#e5822a" stroke-width="1.4"/><rect x="291" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#e5822a" stroke-width="1.4"/><line x1="298" y1="300" x2="298" y2="305" stroke="#e5822a" stroke-width="1.4"/><rect x="309" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#e5822a" stroke-width="1.4"/><line x1="316" y1="300" x2="316" y2="305" stroke="#e5822a" stroke-width="1.4"/><rect x="364.0" y="246.0" width="92" height="32" rx="6" fill="#84553a"/><text x="410" y="266.5" fill="#fbfbf8" font-size="13" font-weight="700" text-anchor="middle">Serveurs</text><rect x="383" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#84553a" stroke-width="1.4"/><line x1="390" y1="300" x2="390" y2="305" stroke="#84553a" stroke-width="1.4"/><rect x="401" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#84553a" stroke-width="1.4"/><line x1="408" y1="300" x2="408" y2="305" stroke="#84553a" stroke-width="1.4"/><rect x="419" y="290" width="14" height="10" rx="1.5" fill="none" stroke="#84553a" stroke-width="1.4"/><line x1="426" y1="300" x2="426" y2="305" stroke="#84553a" stroke-width="1.4"/><text x="22" y="330" fill="#8b9aa5" font-size="11">Schéma de principe</text></svg></figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 2.04</span> BUT1, 2026, en groupe</p>
+          <h3>JurisNova, l'infrastructure d'un cabinet d'avocats</h3>
+          <p>Conception de l'infrastructure réseau complète d'un cabinet d'avocats fictif. Dans l'équipe, je m'occupais du choix du matériel et du budget, du site web du cabinet en PHP, et des supports de la soutenance.</p>
+          <p class="tools">Dimensionnement, budget, PHP, MySQL, XAMPP</p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual"><svg viewBox="0 0 480 340" role="img" aria-label="Illustration : un réseau /24 découpé en sous-réseaux de tailles différentes, comme dans un outil IPAM" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, sans-serif"><rect x="24" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="39" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="54" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="69" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="84" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="99" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="114" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="129" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="144" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="159" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="174" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="189" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="204" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="219" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="234" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="249" y="40" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="24" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="39" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="54" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="69" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="84" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="99" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="114" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="129" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="144" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="159" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="174" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="189" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="204" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="219" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="234" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="249" y="55" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="24" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="39" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="54" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="69" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="84" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="99" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="114" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="129" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="144" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="159" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="174" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="189" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="204" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="219" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="234" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="249" y="70" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="24" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="39" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="54" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="69" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="84" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="99" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="114" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="129" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="144" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="159" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="174" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="189" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="204" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="219" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="234" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="249" y="85" width="13" height="13" rx="2" fill="#2c6db3"/><rect x="24" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="39" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="54" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="69" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="84" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="99" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="114" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="129" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="144" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="159" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="174" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="189" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="204" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="219" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="234" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="249" y="100" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="24" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="39" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="54" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="69" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="84" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="99" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="114" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="129" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="144" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="159" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="174" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="189" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="204" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="219" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="234" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="249" y="115" width="13" height="13" rx="2" fill="#3c9a5c"/><rect x="24" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="39" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="54" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="69" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="84" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="99" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="114" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="129" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="144" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="159" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="174" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="189" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="204" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="219" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="234" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="249" y="130" width="13" height="13" rx="2" fill="#e5822a"/><rect x="24" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="39" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="54" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="69" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="84" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="99" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="114" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="129" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="144" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="159" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="174" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="189" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="204" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="219" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="234" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="249" y="145" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="24" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="39" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="54" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="69" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="84" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="99" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="114" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="129" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="144" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="159" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="174" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="189" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="204" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="219" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="234" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="249" y="160" width="13" height="13" rx="2" fill="#84553a"/><rect x="24" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="39" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="54" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="69" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="84" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="99" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="114" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="129" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="144" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="159" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="174" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="189" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="204" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="219" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="234" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="249" y="175" width="13" height="13" rx="2" fill="#84553a"/><rect x="24" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="39" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="54" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="69" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="84" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="99" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="114" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="129" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="144" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="159" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="174" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="189" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="204" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="219" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="234" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="249" y="190" width="13" height="13" rx="2" fill="#84553a"/><rect x="24" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="39" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="54" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="69" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="84" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="99" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="114" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="129" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="144" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="159" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="174" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="189" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="204" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="219" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="234" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="249" y="205" width="13" height="13" rx="2" fill="#84553a"/><rect x="24" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="39" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="54" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="69" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="84" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="99" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="114" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="129" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="144" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="159" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="174" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="189" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="204" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="219" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="234" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="249" y="220" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="24" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="39" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="54" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="69" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="84" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="99" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="114" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="129" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="144" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="159" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="174" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="189" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="204" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="219" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="234" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="249" y="235" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="24" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="39" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="54" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="69" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="84" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="99" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="114" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="129" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="144" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="159" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="174" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="189" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="204" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="219" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="234" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="249" y="250" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="24" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="39" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="54" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="69" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="84" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="99" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="114" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="129" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="144" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="159" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="174" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="189" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="204" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="219" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="234" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><rect x="249" y="265" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a" stroke-width="1"/><text x="24" y="26" fill="#8b9aa5" font-size="12">192.168.10.0/24, une case par adresse</text><rect x="290" y="59" width="13" height="13" rx="2" fill="#2c6db3"/><text x="312" y="70" fill="#eef1f0" font-size="13">192.168.10.0/26</text><text x="312" y="86" fill="#8b9aa5" font-size="11">64 adresses</text><rect x="290" y="105" width="13" height="13" rx="2" fill="#3c9a5c"/><text x="312" y="116" fill="#eef1f0" font-size="13">.64/27</text><text x="312" y="132" fill="#8b9aa5" font-size="11">32 adresses</text><rect x="290" y="151" width="13" height="13" rx="2" fill="#e5822a"/><text x="312" y="162" fill="#eef1f0" font-size="13">.96/28</text><text x="312" y="178" fill="#8b9aa5" font-size="11">16 adresses</text><rect x="290" y="197" width="13" height="13" rx="2" fill="#84553a"/><text x="312" y="208" fill="#eef1f0" font-size="13">.128/26</text><text x="312" y="224" fill="#8b9aa5" font-size="11">64 adresses</text><rect x="290" y="243" width="13" height="13" rx="2" fill="none" stroke="#3a4c5a"/><text x="312" y="254" fill="#eef1f0" font-size="13">Libre</text></svg></figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 2.03</span> BUT1, 2026</p>
+          <h3>Un outil de gestion d'adresses IP</h3>
+          <p>Application web de type IPAM pour suivre les réseaux et les adresses attribuées, développée en Python avec Flask et une base MySQL, puis présentée à l'oral.</p>
+          <p class="tools">Python, Flask, MySQL, adressage IPv4</p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual"><svg viewBox="0 0 480 340" role="img" aria-label="Graphique : prix moyen du gazole, de l'E10 et du SP98 à Ermont, Taverny et Franconville" xmlns="http://www.w3.org/2000/svg" font-family="Archivo, sans-serif"><line x1="60" x2="456" y1="270.0" y2="270.0" stroke="#3a4c5a" stroke-width="1"/><text x="50" y="274.0" fill="#8b9aa5" font-size="12" text-anchor="end">1,50 €</text><line x1="60" x2="456" y1="219.99999999999994" y2="219.99999999999994" stroke="#3a4c5a" stroke-width="1"/><text x="50" y="223.99999999999994" fill="#8b9aa5" font-size="12" text-anchor="end">1,60 €</text><line x1="60" x2="456" y1="170.00000000000003" y2="170.00000000000003" stroke="#3a4c5a" stroke-width="1"/><text x="50" y="174.00000000000003" fill="#8b9aa5" font-size="12" text-anchor="end">1,70 €</text><line x1="60" x2="456" y1="119.99999999999997" y2="119.99999999999997" stroke="#3a4c5a" stroke-width="1"/><text x="50" y="123.99999999999997" fill="#8b9aa5" font-size="12" text-anchor="end">1,80 €</text><line x1="60" x2="456" y1="70.00000000000006" y2="70.00000000000006" stroke="#3a4c5a" stroke-width="1"/><text x="50" y="74.00000000000006" fill="#8b9aa5" font-size="12" text-anchor="end">1,90 €</text><rect x="92" y="205.5" width="25" height="64.5" rx="3" fill="#e5822a"><title>Gazole à Ermont : 1.629 €/L</title></rect><rect x="123" y="162.49999999999994" width="25" height="107.50000000000006" rx="3" fill="#3c9a5c"><title>E10 à Ermont : 1.715 €/L</title></rect><rect x="154" y="98.99999999999997" width="25" height="171.00000000000003" rx="3" fill="#2c6db3"><title>SP98 à Ermont : 1.842 €/L</title></rect><text x="132" y="292" fill="#eef1f0" font-size="13" font-weight="600" text-anchor="middle">Ermont</text><rect x="220" y="227.5" width="25" height="42.5" rx="3" fill="#e5822a"><title>Gazole à Taverny : 1.585 €/L</title></rect><rect x="251" y="184.00000000000003" width="25" height="85.99999999999997" rx="3" fill="#3c9a5c"><title>E10 à Taverny : 1.672 €/L</title></rect><rect x="282" y="145.49999999999994" width="25" height="124.50000000000006" rx="3" fill="#2c6db3"><title>SP98 à Taverny : 1.749 €/L</title></rect><text x="260" y="292" fill="#eef1f0" font-size="13" font-weight="600" text-anchor="middle">Taverny</text><rect x="348" y="218.5" width="25" height="51.5" rx="3" fill="#e5822a"><title>Gazole à Franconville : 1.603 €/L</title></rect><rect x="379" y="174.00000000000003" width="25" height="95.99999999999997" rx="3" fill="#3c9a5c"><title>E10 à Franconville : 1.692 €/L</title></rect><rect x="410" y="140.50000000000006" width="25" height="129.49999999999994" rx="3" fill="#2c6db3"><title>SP98 à Franconville : 1.759 €/L</title></rect><text x="388" y="292" fill="#eef1f0" font-size="13" font-weight="600" text-anchor="middle">Franconville</text><rect x="92" y="22" width="12" height="12" rx="2" fill="#e5822a"/><text x="110" y="33" fill="#eef1f0" font-size="13">Gazole</text><rect x="180" y="22" width="12" height="12" rx="2" fill="#3c9a5c"/><text x="198" y="33" fill="#eef1f0" font-size="13">E10</text><rect x="268" y="22" width="12" height="12" rx="2" fill="#2c6db3"/><text x="286" y="33" fill="#eef1f0" font-size="13">SP98</text><text x="456" y="33" fill="#8b9aa5" font-size="12" text-anchor="end">prix moyen au litre</text><text x="60" y="322" fill="#8b9aa5" font-size="11">Données data.gouv.fr traitées par le script, automne 2024</text></svg></figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 1.5</span> BUT1, 2025</p>
+          <h3>Le prix des carburants autour de chez moi</h3>
+          <p>Un script Python lit le jeu de données public des prix des carburants, nettoie les prix, simplifie les horaires avec des expressions régulières et calcule moyennes, minimums et maximums pour Ermont, Taverny et Franconville. Il génère ensuite tout seul une page web avec un graphique. Celui-ci est refait à partir des mêmes données.</p>
+          <p class="tools">Python, CSV, regex, HTML, Chart.js</p>
+          <p><a class="dl" href="media/sae15-prix-carburants.zip" download>Télécharger le projet (zip, 115 Ko)</a></p>
+        </div>
+      </article>
+
+      <article class="feat">
+        <figure class="visual visual-video">
+          <video controls preload="none" poster="media/sensibilisation-poster.webp">
+            <source src="media/sensibilisation-ransomware.mp4" type="video/mp4">
+            Votre navigateur ne lit pas cette vidéo. <a href="media/sensibilisation-ransomware.mp4">Téléchargez-la ici.</a>
+          </video>
+        </figure>
+        <div class="feat-text">
+          <p class="meta"><span>SAÉ 1.1</span> BUT1, 2025, en binôme</p>
+          <h3>Sensibiliser aux rançongiciels en trois minutes</h3>
+          <p>Une vidéo destinée aux nouveaux arrivants d'une entreprise : comment un rançongiciel entre dans un réseau, ce qu'il coûte, et les bons réflexes pour l'éviter.</p>
+        </div>
+      </article>
+
+      <div class="more">
+        <h3>Aussi</h3>
+        <ul>
+          <li><strong>SAÉ 2.01</strong> : infrastructure réseau multi-sites (VLAN, routage, DHCP).</li>
+          <li><strong>SAÉ 2.02</strong> : modulation AM/FM et étude d'un talkie-walkie.</li>
+          <li><strong>SAÉ 1.4</strong> : mon premier site web en HTML et CSS, ancêtre de celui-ci.</li>
+          <li><strong>Perso</strong> : une manette Guitar Hero à base d'Arduino Nano, et un aéroglisseur.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="competences" class="block" aria-labelledby="t-comp">
+      <h2 id="t-comp">Compétences</h2>
+      <p class="lead">Rangées selon les compétences du BUT, avec ce que j'ai réellement pratiqué.</p>
+
+      <div class="skills">
+        <div class="skill">
+          <span class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6" y="18" width="28" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="10.5" r="1.6" fill="#3c9a5c"/><circle cx="11" cy="22.5" r="1.6" fill="#3c9a5c"/><path d="M20 27v6M12 33h16" stroke="currentColor" stroke-width="2"/></svg></span>
+          <h3>Administrer</h3>
+          <p>Installer et configurer des services réseau, déployer des postes en masse.</p>
+          <p class="tools">Linux, Windows, Bash, DHCP et relais DHCP, PXE et FOG Project, serveurs web</p>
+        </div>
+        <div class="skill">
+          <span class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 28 L20 12 L30 28 Z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="12" r="4.5" fill="#e5822a"/><circle cx="10" cy="28" r="4.5" fill="#2c6db3"/><circle cx="30" cy="28" r="4.5" fill="#3c9a5c"/></svg></span>
+          <h3>Connecter</h3>
+          <p>Relier des sites et faire passer la voix sur IP.</p>
+          <p class="tools">VLAN, routage, SIP, FreePBX, 3CX, Asterisk, transmission et modulation de signaux</p>
+        </div>
+        <div class="skill">
+          <span class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 11 L5 20 L14 29M26 11 L35 20 L26 29" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 9 L18 31" stroke="#2c6db3" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+          <h3>Programmer</h3>
+          <p>Automatiser, traiter des données, construire des outils.</p>
+          <p class="tools">C, Python (Flask), PHP, PostgreSQL et MySQL, HTML et CSS, Git</p>
+        </div>
+        <div class="skill">
+          <span class="ico"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 5 L33 10 V19 C33 27 27 32 20 35 C13 32 7 27 7 19 V10 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 20 L18.5 24.5 L26.5 15.5" fill="none" stroke="#3c9a5c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Sécuriser</h3>
+          <p>Ma spécialité depuis la deuxième année.</p>
+          <p class="tools">Pare-feux OPNsense et Stormshield, filtrage et NAT, reconnaissance réseau avec Nmap sous Kali Linux, analyse de trafic avec Wireshark, sensibilisation des utilisateurs</p>
+        </div>
+      </div>
+
+      <dl class="langs">
+        <div><dt>Anglais</dt><dd>compétence professionnelle complète</dd></div>
+        <div><dt>Allemand</dt><dd>notions</dd></div>
+      </dl>
+    </section>
+
+    <section id="parcours" class="block" aria-labelledby="t-parcours">
+      <h2 id="t-parcours">Parcours</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">2025 – aujourd'hui</p>
+          <h3>BUT Réseaux &amp; Télécommunications</h3>
+          <p>IUT de Villetaneuse, Université Sorbonne Paris Nord. Parcours cybersécurité depuis septembre 2026.</p>
+        </li>
+        <li>
+          <p class="when">Février – juin 2025</p>
+          <h3>Bénévole chez Argentri, Argenteuil</h3>
+          <p>30 heures dans une association : préparation d'un événement de collecte de fonds, tri de vêtements pour le recyclage ou la redistribution.</p>
+        </li>
+        <li>
+          <p class="when">2024 – 2025</p>
+          <h3>Prépa intégrée, ECE Paris</h3>
+          <p>Une année d'école d'ingénieurs qui m'a fait découvrir le C et le travail en équipe sur projet, et qui m'a confirmé que je voulais du concret.</p>
+        </li>
+        <li>
+          <p class="when">2021 – 2024</p>
+          <h3>Bac STI2D, spécialité ITEC</h3>
+          <p>Lycée Notre-Dame Sainte-Famille, Sannois.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="block aside" aria-labelledby="t-dehors">
+      <h2 id="t-dehors">En dehors des cours</h2>
+      <p>Je joue de la trompette depuis 2013, dont plusieurs années dans un groupe de jazz au conservatoire d'Ermont. J'ai aussi joué au tennis en club à l'ACT Ermont. Et je joue aux jeux vidéo, ce qui a fini par me donner envie d'en écrire un.</p>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="t-contact">
+      <h2 id="t-contact">Un stage, une question, un projet ?</h2>
+      <p><a class="mail" href="mailto:vincentdesmay@gmail.com">vincentdesmay@gmail.com</a></p>
+      <p class="contact-links">
+        <a href="cv.pdf" download>Mon CV en PDF</a>
+        <a href="https://github.com/Viimayonnaise">GitHub</a>
+        <!-- Ajoute ici ton LinkedIn quand il est prêt :
+        <a href="https://www.linkedin.com/in/TON-PROFIL">LinkedIn</a> -->
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Vincent Desmay, 2026. Site fait main en HTML et CSS, sans framework.</p>
+  </footer>
+</body>
+</html>
